@@ -14,3 +14,21 @@ build/
 .idea/
 # OS
 .DS_Store
+# mypy
+.mypy_cache/
+
+# poetry
+poetry.lock
+
+# ruff
+.ruff_cache/
+
+# pytest coverage reports
+htmlcov/
+
+# Jupyter Notebook checkpoints
+*.ipynb_checkpoints
+
+# Logs and temp files
+*.log
+*.tmp
